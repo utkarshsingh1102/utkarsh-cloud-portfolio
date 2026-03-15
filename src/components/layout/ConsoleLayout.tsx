@@ -9,7 +9,7 @@ export default function ConsoleLayout({ children }: { children: React.ReactNode 
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
 
   return (
-    <div className="flex h-screen bg-aws-dark overflow-hidden">
+    <div className="flex h-screen overflow-hidden theme-transition" style={{ backgroundColor: "var(--aws-bg)" }}>
       {/* Sidebar */}
       <Sidebar
         open={sidebarOpen}
@@ -33,7 +33,7 @@ export default function ConsoleLayout({ children }: { children: React.ReactNode 
         }`}
       >
         <Header onMenuClick={() => setSidebarOpen(!sidebarOpen)} />
-        <main className="flex-1 overflow-y-auto bg-aws-dark">
+        <main className="flex-1 overflow-y-auto" style={{ backgroundColor: "var(--aws-bg)" }}>
           <div className="animate-fade-in">{children}</div>
         </main>
       </div>

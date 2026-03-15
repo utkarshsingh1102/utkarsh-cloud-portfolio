@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import ThemeProvider from "@/components/layout/ThemeProvider";
 import ConsoleLayout from "@/components/layout/ConsoleLayout";
 
 export const metadata: Metadata = {
@@ -10,9 +11,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="dark">
-      <body className="bg-aws-dark text-aws-text antialiased">
-        <ConsoleLayout>{children}</ConsoleLayout>
+    <html lang="en" suppressHydrationWarning>
+      <body className="antialiased">
+        <ThemeProvider>
+          <ConsoleLayout>{children}</ConsoleLayout>
+        </ThemeProvider>
       </body>
     </html>
   );

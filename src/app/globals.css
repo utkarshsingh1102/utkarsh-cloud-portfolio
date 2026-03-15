@@ -48,8 +48,8 @@
   --aws-text:           #1f2328;
   --aws-text-secondary: #57606a;
   --aws-text-muted:     #9ea9b0;
-  --aws-header:         #24292f;   /* keep header dark in light mode — AWS style */
-  --aws-header-border:  #3a4149;
+  --aws-header:         #ffffff;   /* light header in light mode */
+  --aws-header-border:  #d0d7de;
   --aws-blue:           #0969da;
   --aws-blue-hover:     #0550ae;
 

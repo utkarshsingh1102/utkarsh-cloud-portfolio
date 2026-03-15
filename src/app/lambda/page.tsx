@@ -54,7 +54,7 @@ export default function LambdaPage() {
                   <Zap size={14} className="text-yellow-400" />
                 </div>
                 <div>
-                  <h3 className="font-medium text-white group-hover:text-aws-orange transition-colors text-sm">
+                  <h3 className="font-medium text-aws-text group-hover:text-aws-orange transition-colors text-sm">
                     {fn.name}
                   </h3>
                   <p className="text-aws-text-muted text-xs">{fn.runtime}</p>
@@ -131,7 +131,7 @@ export default function LambdaPage() {
                 <div className="flex items-center gap-3">
                   <Zap size={18} className="text-yellow-400" />
                   <div>
-                    <h2 className="font-semibold text-white">{detail.name}</h2>
+                    <h2 className="font-semibold text-aws-text">{detail.name}</h2>
                     <p className="text-aws-text-muted text-xs">{detail.id}</p>
                   </div>
                 </div>

@@ -93,7 +93,7 @@ export default function IAMPage() {
                         <Shield size={16} className="text-red-400" />
                       </div>
                       <div>
-                        <p className="font-medium text-white text-sm">{role.name}</p>
+                        <p className="font-medium text-aws-text text-sm">{role.name}</p>
                         <p className="text-aws-text-muted text-xs">{role.type}</p>
                       </div>
                     </div>
@@ -167,7 +167,7 @@ export default function IAMPage() {
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
                       <Shield size={16} className="text-red-400" />
-                      <h3 className="font-semibold text-white">{selectedRole.name}</h3>
+                      <h3 className="font-semibold text-aws-text">{selectedRole.name}</h3>
                     </div>
                     <button onClick={() => setSelectedRole(null)}>
                       <X size={14} className="text-aws-text-muted hover:text-aws-text" />
@@ -228,7 +228,7 @@ export default function IAMPage() {
               >
                 <div className="flex items-center gap-2 mb-3">
                   <Users size={14} className="text-aws-blue" />
-                  <h3 className="font-medium text-white text-sm">{group.name}</h3>
+                  <h3 className="font-medium text-aws-text text-sm">{group.name}</h3>
                   <span className="ml-auto text-xs text-aws-text-muted">{group.skills.length} skills</span>
                 </div>
                 <div className="flex flex-wrap gap-1.5">

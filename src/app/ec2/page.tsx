@@ -210,7 +210,7 @@ export default function EC2Page() {
                 <div className="flex items-center gap-3">
                   <Server size={18} className="text-aws-orange" />
                   <div>
-                    <h2 className="font-semibold text-white">{detail.name}</h2>
+                    <h2 className="font-semibold text-aws-text">{detail.name}</h2>
                     <p className="text-aws-text-muted text-xs font-mono">{detail.id}</p>
                   </div>
                 </div>

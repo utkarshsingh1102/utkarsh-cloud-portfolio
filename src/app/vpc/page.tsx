@@ -167,7 +167,7 @@ export default function VPCPage() {
           >
             <div className="flex items-center gap-3 mb-2">
               <Network size={16} className={activeVpc.id === vpc.id ? "text-aws-orange" : "text-purple-400"} />
-              <span className={`font-medium text-sm ${activeVpc.id === vpc.id ? "text-aws-orange" : "text-white"}`}>
+              <span className={`font-medium text-sm ${activeVpc.id === vpc.id ? "text-aws-orange" : "text-aws-text"}`}>
                 {vpc.name}
               </span>
             </div>
@@ -192,7 +192,7 @@ export default function VPCPage() {
         >
           <div className="aws-card p-5">
             <div className="flex items-center justify-between mb-4">
-              <h2 className="font-semibold text-white">{activeVpc.name}</h2>
+              <h2 className="font-semibold text-aws-text">{activeVpc.name}</h2>
               <span className="text-xs text-aws-text-muted font-mono">{activeVpc.cidr}</span>
             </div>
             <ArchitectureDiagram vpc={activeVpc} />

@@ -117,7 +117,7 @@ export default function Home() {
                 All Systems Operational
               </span>
             </div>
-            <h1 className="text-3xl font-bold text-white mb-2 text-glow-orange" style={{fontFamily: "Archivo, sans-serif"}}>
+            <h1 className="text-3xl font-bold text-aws-text mb-2 text-glow-orange" style={{fontFamily: "Archivo, sans-serif"}}>
               {personalInfo.name}
             </h1>
             <p className="text-aws-orange font-semibold mb-3 tracking-wide">{personalInfo.title}</p>
@@ -147,7 +147,7 @@ export default function Home() {
           {/* Stats grid */}
           <div className="grid grid-cols-2 gap-3 flex-shrink-0">
             {stats.map(({ label, value, icon: Icon, color }) => (
-              <div key={label} className="bg-aws-dark/60 border border-aws-border rounded-lg p-3 min-w-[110px]">
+              <div key={label} className="aws-card p-3 min-w-[110px]">
                 <Icon size={16} className={`${color} mb-2`} />
                 <p className={`text-2xl font-bold ${color}`}>{value}</p>
                 <p className="text-aws-text-muted text-xs mt-0.5">{label}</p>
@@ -186,7 +186,7 @@ export default function Home() {
                     <span className={`text-xs font-medium ${statColor}`}>{stat}</span>
                   </div>
                   {/* Service info */}
-                  <h3 className="font-semibold text-white group-hover:text-aws-orange transition-colors">
+                  <h3 className="font-semibold text-aws-text group-hover:text-aws-orange transition-colors">
                     {name}
                   </h3>
                   <p className="text-aws-text-muted text-xs mb-2">{fullName}</p>
